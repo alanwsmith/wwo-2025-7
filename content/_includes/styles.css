@@ -4,6 +4,8 @@
   --sub-color-light: lch(30% 70 120);
   --sub-color-dark: lch(80% 70 120);
   --time: 4000ms;
+  --waves-color-light: lch(30% 30 230);
+  --waves-color-dark: lch(80% 30 230);
 }
 
 .ocean {
@@ -28,9 +30,18 @@
   fill: var(--sub-color-light);
 }
 
-.sub-letter{
+.sub-letter {
   stroke: var(--sub-color-light);
   fill: none;
+}
+
+.waves {
+  width: 100%;
+}
+
+.waves-color {
+  stroke: var(--waves-color-light);
+  fill: var(--waves-color-light);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -42,5 +53,10 @@
   .sub-letter{
     stroke: var(--sub-color-dark);
     fill: none;
+  }
+
+  .waves-color {
+    stroke: var(--waves-color-dark);
+    fill: var(--waves-color-dark);
   }
 }
