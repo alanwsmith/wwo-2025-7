@@ -1,0 +1,42 @@
+:root {
+  --sub-top: 0px;
+  --sub-left: 50vw;
+  --sub-color-light: lch(30% 70 120);
+  --sub-color-dark: lch(80% 70 120);
+}
+
+.ocean {
+  position: relative;
+  height: 30vh;
+  overflow: clip;
+}
+
+.sub {
+  position: absolute;
+  top: var(--sub-top);
+  left: var(--sub-left);
+  width: 30vw;
+  transition: left 2s linear;
+}
+
+.sub-color {
+  stroke: var(--sub-color-light);
+  fill: var(--sub-color-light);
+}
+
+.sub-letter{
+  stroke: var(--sub-color-light);
+  fill: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .sub-color {
+    stroke: var(--sub-color-dark);
+    fill: var(--sub-color-dark);
+  }
+
+  .sub-letter{
+    stroke: var(--sub-color-dark);
+    fill: none;
+  }
+}
