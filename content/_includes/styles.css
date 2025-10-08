@@ -1,11 +1,11 @@
 :root {
-  --sub-top: 0px;
-  --sub-left: 50vw;
-  --sub-color-light: lch(30% 70 120);
   --sub-color-dark: lch(80% 70 120);
+  --sub-color-light: lch(30% 70 120);
+  --sub-left: 50vw;
+  --sub-top: 0px;
   --time: 4000ms;
-  --waves-color-light: lch(30% 30 230);
   --waves-color-dark: lch(80% 30 230);
+  --waves-color-light: lch(30% 30 230);
 }
 
 .ocean {
